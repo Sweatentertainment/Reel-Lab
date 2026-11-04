@@ -16,7 +16,8 @@
 
    4 Nov: Orchard asked to see the deck. The hook ("on Ry's side of the
    table, pushing"), the map intro, the gap card and the Holy Water line
-   were softened so it reads as one team, not us versus them.
+   were softened so it reads as one team, not us versus them. Then PJ:
+   Orchard lead the album, so the whole deck now says 'supporting'.
 
    MUST NOT: run down The Orchard (they hold distribution and the ad
    budget, and get invoiced for spend); promise a playlist; pitch a
@@ -130,11 +131,11 @@ export const SLIDES = [
       <div class="pad l-mid">
         <div class="label reveal" style="margin-bottom:44px">The brief, in one line</div>
         <h1 class="display reveal" style="--d:.1s;font-size:124px;line-height:0.98;color:#fff;max-width:1700px">
-          Someone in Europe<br>holding the whole<br>plan for the album.
+          An extra pair of hands<br>in Europe, supporting<br>the album campaign.
         </h1>
         <p class="body reveal" style="--d:.26s;font-size:25px;max-width:1100px;margin-top:52px">
-          One person whose only record this winter is Ry&rsquo;s, working alongside Red Light,
-          The Orchard and every partner on it.
+          One person whose only record this winter is Ry&rsquo;s, supporting The Orchard,
+          Red Light and every partner on it.
         </p>
       </div>`,
   },
@@ -150,8 +151,8 @@ export const SLIDES = [
           Who is already on it.
         </h2>
         <p class="body reveal" style="--d:.14s;font-size:22px;max-width:1240px;margin-bottom:44px">
-          None of this changes. What is missing is someone in the middle of it, holding it
-          all together &mdash; especially in Europe.
+          None of this changes, and The Orchard leads the album. We add one person in Europe
+          whose only job is this record, supporting everyone on it.
         </p>
 
         <ol class="steps reveal" style="--d:.22s;grid-template-columns:repeat(4,1fr);row-gap:44px">
@@ -162,12 +163,12 @@ export const SLIDES = [
           ${card('Brands', 'Firebird', 'The sponsor deck, due this week.')}
           ${card('Physical', 'Diggers · Merch Collective', 'Vinyl in manufacture. D2C in place.')}
           ${card('Content', 'Videos for every song', 'Already shot.')}
-          ${card('The gap', 'The middle, in Europe', 'The plan, the ads, the events, and keeping it all moving. That is us.')}
+          ${card('Support', 'Europe, day to day', 'The ads, the events, and keeping things moving between the partners. That is us.')}
         </ol>
       </div>`,
   },
 
-  act({ label: 'The job', line: 'Your product manager, in Europe' }),
+  act({ label: 'The job', line: 'Supporting the campaign in Europe' }),
 
   /* 06 — product management, day to day. SuzAnn's one note on the deck
      (29 Oct): "beyond the pop ups and the ads what will you be doing as
@@ -184,18 +185,18 @@ export const SLIDES = [
           What we do.
         </h2>
         <p class="body reveal" style="--d:.14s;font-size:22px;max-width:1340px;margin-bottom:44px">
-          The events and the ads are the visible part. The product management role is to own
-          the European campaign day to day and make sure all the different parts connect.
+          The events and the ads are the visible part. Day to day, the role is to support
+          The Orchard&rsquo;s campaign in Europe and make sure all the different parts connect.
         </p>
 
         <ol class="steps reveal" style="--d:.22s;grid-template-columns:repeat(4,1fr);row-gap:40px">
           ${pts([
-            ['The roadmap', 'Building and managing the release roadmap across the singles, the album and the tour.'],
-            ['Priorities and timelines', 'Setting the priorities, timelines and deliverables across the US, Germany, the UK and Belgium.'],
-            ['Coordination', 'Coordinating the teams and chasing everything through to completion.'],
+            ['The roadmap', 'Supporting the release roadmap across the singles, the album and the tour, with The Orchard and Red Light.'],
+            ['Priorities and timelines', 'Helping set the priorities, timelines and deliverables across the US, Germany, the UK and Belgium.'],
+            ['Coordination', 'Keeping the teams joined up and following everything through to completion.'],
             ['Pitching and opportunities', 'Supporting DSP and editorial pitching, and finding wider playlist, radio, press, creator and partnership opportunities.'],
             ['The data', 'Reviewing the numbers weekly and making recommendations on markets, creative, spend and next actions.'],
-            ['Release week and events', 'Managing release week planning, the events and the other campaign moments.'],
+            ['Release week and events', 'Supporting release week planning, the events and the other campaign moments.'],
             ['Keeping you up to date', 'Keeping management and Ry up to date on how it is going, and flagging any decisions or approvals needed.'],
           ])}
         </ol>
@@ -270,8 +271,8 @@ export const SLIDES = [
     title: 'The album',
     sub: 'LA, New York, then Europe in the same week',
     headline: 'Release week, with Ry out and doing things.',
-    body: `Red Light and Orchard US run the American dates. We run Europe and keep the
-      week joined up.`,
+    body: `The Orchard and Red Light run release week. We support the European leg and
+      help keep the week joined up.`,
     points: [
       { t: 'In-stores', b: 'Rough Trade in London and a German store through Orchard Germany.' },
       { t: 'Radio sessions', b: 'KCRW and KEXP in the US. We go after the European equivalents early.' },
