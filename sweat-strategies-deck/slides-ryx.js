@@ -14,6 +14,10 @@
    Ry, via Steve, paying out of his own pocket, and "not a sell, sell,
    sell" type. So it is short, and nothing in it asks him to sell.
 
+   4 Nov: Orchard asked to see the deck. The hook ("on Ry's side of the
+   table, pushing"), the map intro, the gap card and the Holy Water line
+   were softened so it reads as one team, not us versus them.
+
    MUST NOT: run down The Orchard (they hold distribution and the ad
    budget, and get invoiced for spend); promise a playlist; pitch a
    co-brand, countdown or clipping; pitch what is covered (Shore Fire,
@@ -126,10 +130,11 @@ export const SLIDES = [
       <div class="pad l-mid">
         <div class="label reveal" style="margin-bottom:44px">The brief, in one line</div>
         <h1 class="display reveal" style="--d:.1s;font-size:124px;line-height:0.98;color:#fff;max-width:1700px">
-          Someone in Europe<br>on Ry&rsquo;s side of<br>the table, pushing.
+          Someone in Europe<br>holding the whole<br>plan for the album.
         </h1>
         <p class="body reveal" style="--d:.26s;font-size:25px;max-width:1100px;margin-top:52px">
-          Someone who works only for Ry on this record, and holds the whole plan.
+          One person whose only record this winter is Ry&rsquo;s, working alongside Red Light,
+          The Orchard and every partner on it.
         </p>
       </div>`,
   },
@@ -145,8 +150,8 @@ export const SLIDES = [
           Who is already on it.
         </h2>
         <p class="body reveal" style="--d:.14s;font-size:22px;max-width:1240px;margin-bottom:44px">
-          None of this changes. What is missing is someone in the middle of it, working for
-          Ry &mdash; especially in Europe.
+          None of this changes. What is missing is someone in the middle of it, holding it
+          all together &mdash; especially in Europe.
         </p>
 
         <ol class="steps reveal" style="--d:.22s;grid-template-columns:repeat(4,1fr);row-gap:44px">
@@ -157,7 +162,7 @@ export const SLIDES = [
           ${card('Brands', 'Firebird', 'The sponsor deck, due this week.')}
           ${card('Physical', 'Diggers · Merch Collective', 'Vinyl in manufacture. D2C in place.')}
           ${card('Content', 'Videos for every song', 'Already shot.')}
-          ${card('The gap', 'Europe, for Ry', 'The plan, the ads, the events and the chasing. That is us.')}
+          ${card('The gap', 'The middle, in Europe', 'The plan, the ads, the events, and keeping it all moving. That is us.')}
         </ol>
       </div>`,
   },
@@ -252,8 +257,6 @@ export const SLIDES = [
     title: 'The November single',
     sub: 'Album pre-save and vinyl pre-order open',
     headline: 'The launch.',
-    body: `Holy Water was performing well and the ads stopped before anyone noticed.
-      This time someone is watching every day.`,
     points: [
       { t: 'The ads', b: 'Tested first, then scaled on what is working, market by market.' },
       { t: 'The pre-save', b: 'The single leads to the album pre-save. That is the number we track.' },
@@ -408,7 +411,7 @@ export const SLIDES = [
             ['The vinyl date', 'It sets the album date and the February week.'],
             ['The money route', 'The ad budget sits with Orchard. We invoice them for spend.'],
             ['Access', 'Meta, Spotify for Artists, the videos, the newsletter. So Lay can start straight away.'],
-            ['An intro to each partner', 'Orchard US and Germany, Shore Fire, Circa, Firebird. After that we do the chasing.'],
+            ['An intro to each partner', 'Orchard US and Germany, Shore Fire, Circa, Firebird. After that we take it from there.'],
             ['An hour with Ry', 'Before we build anything.'],
           ])}
         </ol>
