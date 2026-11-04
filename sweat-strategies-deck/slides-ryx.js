@@ -134,8 +134,8 @@ export const SLIDES = [
           An extra pair of hands<br>in Europe, supporting<br>the album campaign.
         </h1>
         <p class="body reveal" style="--d:.26s;font-size:25px;max-width:1100px;margin-top:52px">
-          One person whose only record this winter is Ry&rsquo;s, supporting The Orchard,
-          Red Light and every partner on it.
+          A dedicated person on Ry&rsquo;s record, supporting The Orchard, Red Light and
+          every partner on it.
         </p>
       </div>`,
   },
@@ -151,8 +151,8 @@ export const SLIDES = [
           Who is already on it.
         </h2>
         <p class="body reveal" style="--d:.14s;font-size:22px;max-width:1240px;margin-bottom:44px">
-          None of this changes, and The Orchard leads the album. We add one person in Europe
-          whose only job is this record, supporting everyone on it.
+          None of this changes, and The Orchard leads the album. We add a dedicated person
+          in Europe, supporting everyone on it.
         </p>
 
         <ol class="steps reveal" style="--d:.22s;grid-template-columns:repeat(4,1fr);row-gap:44px">
